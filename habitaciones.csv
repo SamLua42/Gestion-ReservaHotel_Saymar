@@ -1,0 +1,33 @@
+numero;tipo;estado;precio
+201;Simple;Disponible; S/ 30.00 
+202;Simple;Disponible; S/ 30.00 
+203;Simple;Disponible; S/ 30.00 
+204;Simple;Disponible; S/ 30.00 
+205;Simple;Disponible; S/ 30.00 
+206;Simple;Disponible; S/ 30.00 
+207;Simple;Mantenimiento; S/ 30.00 
+208;Simple;Disponible; S/ 30.00 
+301;Simple;Disponible; S/ 30.00 
+302;Simple;Disponible; S/ 30.00 
+303;Simple;Disponible; S/ 30.00 
+304;Simple;Disponible; S/ 30.00 
+305;Doble S/N;Disponible; S/ 50.00 
+306;Doble S/N;Disponible; S/ 50.00 
+307;Doble S/N;Disponible; S/ 50.00 
+308;Doble S/N;Disponible; S/ 50.00 
+401;Doble S/N;Disponible; S/ 50.00 
+402;Doble S/N;Disponible; S/ 50.00 
+403;Doble C/N;Disponible; S/ 60.00 
+404;Doble C/N;Disponible; S/ 60.00 
+405;Doble C/N;Disponible; S/ 60.00 
+406;Doble C/N;Disponible; S/ 60.00 
+407;Doble C/N;Disponible; S/ 60.00 
+408;Doble C/N;Disponible; S/ 60.00 
+501;Matrimonial;Disponible; S/ 150.00 
+502;Matrimonial;Disponible; S/ 150.00 
+503;Matrimonial;Mantemimiento; S/ 150.00 
+504;Matrimonial;Disponible; S/ 150.00 
+505;Matrimonial;Disponible; S/ 150.00 
+506;Matrimonial;Disponible; S/ 150.00 
+507;Matrimonial;Disponible; S/ 150.00 
+508;Matrimonial;Disponible; S/ 150.00 
