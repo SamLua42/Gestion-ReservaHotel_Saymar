@@ -2,11 +2,9 @@
 
 Sistema de escritorio para la gestión y reserva hotelera del hotel SAYMAR, desarrollado en Java con interfaz gráfica Swing.
 
----
-
-## 📌 Estado del Proyecto
-
-🚧 En desarrollo
+![Estado](https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
 
 ---
 
@@ -24,24 +22,21 @@ HotelSys es una aplicación de escritorio que permite gestionar las operaciones 
 - Check-in y check-out de clientes
 - Control de consumos y productos
 - Registro de pagos
-- Interfaz personalizada con componentes visuales propios (botones redondeados, degradados, calendario)
+- Interfaz personalizada con componentes visuales propios
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Tecnologías
 
-| Tecnología | Uso |
-|---|---|
-| Java (JDK) | Lenguaje principal |
-| Java Swing | Interfaz gráfica de usuario |
-| Patrón MVC | Arquitectura del proyecto |
-| Archivos CSV | Persistencia de datos |
-| JCalendar 1.4 | Selector de fechas |
-| Eclipse IDE | Entorno de desarrollo |
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
+![Swing](https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=java&logoColor=white)
+![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square&logo=files&logoColor=white)
+![MVC](https://img.shields.io/badge/Patr%C3%B3n-MVC-blue?style=flat-square)
+![JCalendar](https://img.shields.io/badge/JCalendar-1.4-orange?style=flat-square)
 
 ---
 
-## 📁 Estructura del Proyecto
+## 📁 Estructura del proyecto
 
 ```
 HotelSys/
@@ -57,7 +52,7 @@ HotelSys/
 
 ---
 
-## ▶️ Cómo Ejecutar
+## ▶️ Cómo ejecutar
 
 1. Clonar el repositorio
 2. Abrir en Eclipse IDE
@@ -66,7 +61,7 @@ HotelSys/
 
 ---
 
-## 📸 Capturas de Pantalla
+## 📸 Capturas de pantalla
 
 > _Próximamente_
 
@@ -75,4 +70,4 @@ HotelSys/
 ## 👩‍💻 Autora
 
 **Beatriz Valencia**
-📎 [github.com/SamLua42](https://github.com/SamLua42)
+[![GitHub](https://img.shields.io/badge/GitHub-SamLua42-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SamLua42)
